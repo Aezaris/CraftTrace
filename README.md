@@ -1,15 +1,27 @@
-# CraftTrace by AezCore
+# AltTrace by AezCore
 
-Track profession cooldowns, compare estimated crafting profits and see when each character is ready to craft in **World of Warcraft Forever**. Auctionator supplies market prices when available.
+**CraftTrace is now AltTrace.** Track rested XP and crafting cooldowns across characters in **World of Warcraft Forever**. Switch between **Rested XP** and **Crafting** in the full dashboard or Compact.
 
-## Install or update
+## Choose your download
 
-Open [AezCore Forever](https://github.com/Aezaris/AezCoreForever/releases/latest) on Windows. Select **Install** or **Update** next to CraftTrace. If the game is open, type `/reload` when the update finishes.
+In [AezCore Forever](https://github.com/Aezaris/AezCoreForever/releases/latest) 1.9.0 or later, choose **Upgrade** next to AltTrace to keep your CraftTrace data or **Install** for a fresh start. If both addons are already present, choose **Migrate**. Type `/reload` in-game after installation. WoW can stay open.
 
-For manual installation, download the **CraftTrace** ZIP ending in `-Forever.zip` from [Releases](https://github.com/Aezaris/CraftTrace/releases/latest). Extract it into `_forever_\Interface\AddOns`. Check for `AddOns\CraftTrace\CraftTrace.toc`.
+On Forever 1.8.4, choose **Update app** first. For a manual installation, choose one ZIP from the [latest GitHub release](https://github.com/Aezaris/AltTrace/releases/latest).
 
-## In game
+| Your setup | Download one ZIP |
+| --- | --- |
+| New to AltTrace, or already using AltTrace | Choose the file ending in `-Forever.zip`. |
+| Moving from CraftTrace | Choose the file ending in `-Upgrade.zip`. It includes AltTrace and a one-time importer for your timers and settings. |
 
-Use `/crafttrace` to open the tracker and `/ctrace version` to check the installed version. Open each relevant profession on your characters to populate timers.
+Extract the ZIP into `_forever_\Interface\AddOns`. If upgrading from CraftTrace, allow the ZIP to replace `CraftTrace\CraftTrace.toc`. Keep **AltTrace data import** enabled for the first import. This entry loads your previous data without running the old tracker. Existing AltTrace records and preferences take priority.
 
-[Release history](https://github.com/Aezaris/CraftTrace/releases) · [Report an issue](https://github.com/Aezaris/CraftTrace/issues)
+Type `/reload` in-game. WoW can stay open.
+
+## Get started
+
+- Click the gold hourglass on the minimap or type `/at` or `/alttrace` to open the tracker.
+- Use `/at rested` to see which character to play next. Visit each character once to record rested XP. Offline progress and time to full are estimates. Select a character for location, hearthstone and Well Rested details.
+- Use `/at craft` and open each character’s professions to record recipes and cooldowns. Auctionator supplies market prices for profit estimates when available.
+- Use `/at options` to customize the display or `/at version` to check the installed release.
+
+[Release history](https://github.com/Aezaris/AltTrace/releases) · [Report an issue](https://github.com/Aezaris/AltTrace/issues)
